@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest package="com.finixxy.finixxy"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <application
+        android:allowBackup="true"
+        android:label="Finixxy"
+        android:theme="@style/Theme.Material3.DayNight.NoActionBar"
+        android:supportsRtl="true">
+
+        <activity android:name=".GoalsActivity"/>
+        <activity android:name=".InsightsActivity"/>
+        <activity android:name=".ProfileActivity"/>
+        <activity
+            android:name=".AIChatActivity"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity android:name=".AddTransactionActivity"/>
+        <activity android:name=".AddGoalActivity" android:exported="false" />
+
+        <!-- Splash Screen -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+
+        <!-- Main Dashboard -->
+        <activity android:name=".DashboardActivity"/>
+
+
+    </application>
+</manifest>
